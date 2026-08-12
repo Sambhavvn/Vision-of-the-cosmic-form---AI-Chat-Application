@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vision of the cosmic form</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.10.0/styles/atom-one-dark.min.css" />
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar">
+    <button class="new-chat-btn" id="newChatBtn">
+      <span class="plus">+</span> New chat
+    </button>
+
+    <div class="conversations" id="conversationList"></div>
+
+    <div class="sidebar-footer">
+      <div id="providerStatus"></div>
+    </div>
+  </aside>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+      <div class="brand">Vision of the cosmic form</div>
+
+      <div class="status-indicator" id="statusIndicator">
+        <span class="status-dot"></span>
+        <span class="status-text">Ready</span>
+      </div>
+
+      <div class="mode-selector" id="modeSelector">
+        <button class="mode-btn active" data-mode="auto" title="Auto-select based on complexity">Auto</button>
+        <button class="mode-btn" data-mode="simple" title="Simple tasks">Simple</button>
+        <button class="mode-btn" data-mode="complex" title="Complex tasks">Complex</button>
+      </div>
+
+      <select class="provider-select" id="providerSelect">
+      </select>
+    </header>
+
+    <div class="chat-window" id="chatWindow">
+      <div class="empty-state" id="emptyState">
+        <h1>Vision of the cosmic form</h1>
+        <p>One box, several engines underneath. Quick questions get an instant reply from a small fast model; harder ones are routed to a bigger one automatically. Watch the tag under each reply to see who answered.</p>
+      </div>
+    </div>
+
+    <form class="composer" id="composerForm">
+      <button type="button" id="voiceBtn" aria-label="Voice input" title="Voice input">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" stroke="currentColor" stroke-width="2"/><path d="M19 10v2a7 7 0 0 1-14 0v-2" stroke="currentColor" stroke-width="2"/><line x1="12" y1="19" x2="12" y2="23" stroke="currentColor" stroke-width="2"/><line x1="8" y1="23" x2="16" y2="23" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+      <textarea id="messageInput" placeholder="Message Vision of the cosmic form…" rows="1"></textarea>
+      <button type="submit" id="sendBtn" aria-label="Send message">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </form>
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.10.0/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
